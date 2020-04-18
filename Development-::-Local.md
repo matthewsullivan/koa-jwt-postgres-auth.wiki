@@ -31,7 +31,7 @@ Login
     
 View Profile
 
-    $ curl http://127.0.0.1:3000/api/v1/profile/1 -H 'Authorization: Bearer [ACCESS_TOKEN]'
+    $ curl http://127.0.0.1:3000/api/v1/profile/[USER_ID] -H 'Authorization: Bearer [ACCESS_TOKEN]'
     
 Update Profile
 
